@@ -1,0 +1,27 @@
+TaskbarTune 0.4.0
+================
+
+1. Extract the ZIP to a folder you plan to keep.
+2. Open Spotify's Windows desktop app and play a song.
+3. Double-click TaskbarTune.exe.
+4. Right-click the taskbar player to configure it.
+
+Hover to reveal extra controls. Drag the title/artwork to move it between
+taskbars. Use Reset to automatic position to recover automatic placement.
+
+Start with Windows launches TaskbarTune at sign-in. Follow Spotify keeps it
+running in the background, showing/hiding with Spotify. Quit stops that
+background process; run TaskbarTune.exe again to turn it back on.
+
+The portable release includes the .NET runtime. It does not contain a Spotify
+account, Client ID, Client Secret, settings, logs, or authorization token.
+
+Normal playback controls do not require developer setup. Optional queue,
+devices, library, and playlist features use your own Spotify developer app:
+https://github.com/iconiczack93/TaskbarTune/blob/main/docs/spotify-setup.md
+
+Full guide and troubleshooting:
+https://github.com/iconiczack93/TaskbarTune
+
+TaskbarTune is a customized MIT-licensed fork of MechanicWB's Now Playing -
+Taskbar Widget. See LICENSE. Independent project; not affiliated with Spotify.

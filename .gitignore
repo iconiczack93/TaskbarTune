@@ -1,0 +1,39 @@
+# Build outputs and local SDKs
+**/bin/
+**/obj/
+publish/
+artifacts/
+dist/
+*-publish/
+.dotnet*/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.msix
+*.nupkg
+
+# Local configuration, credentials, and diagnostics
+.env
+.env.*
+!.env.example
+settings.json
+settings.json.tmp
+*refresh-token*
+*authorization-url*
+secrets/
+credentials/
+*.key
+*.pem
+*.pfx
+*.p12
+*.log
+
+# Editor and machine-local files
+.vs/
+.vscode/
+*.user
+*.suo
+*.tmp
+Thumbs.db
+.DS_Store
