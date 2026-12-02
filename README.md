@@ -4,7 +4,7 @@
 
 Album art, the current song, and previous / play / next stay within reach. Hover to unfold the extra controls, drag it to another monitor, and get back to what you were doing.
 
-![TaskbarTune's compact player showing album art, song, artist, progress, and playback controls](docs/player.png)
+![TaskbarTune playing If It Means A Lot To You by A Day To Remember](docs/player-adtr.png)
 
 *The compact player. Extra controls unfold on hover.*
 
